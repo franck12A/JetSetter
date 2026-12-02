@@ -1,12 +1,12 @@
-# ✈️ JetSetter
+# JetSetter
 
 Aplicación web integral para la reserva de vuelos. Permite a los usuarios registrarse, buscar vuelos disponibles por fechas (con conexión a la API de Amadeus), ver detalles, gestionar sus vuelos como favoritos y realizar sus reservas. Los administradores disponen de un panel de control avanzado para gestionar los vuelos (productos), las aerolíneas, categorías y características. 
 
 ---
 
-## ⚙️ Tecnologías
+## Tecnologías
 
-### 🖥️ Frontend
+### Frontend
 - **React 19 + Vite 7** (Componentes ágiles y rápido HMR)
 - **CSS Vanilla (Módulos)** (Diseño adaptativo y estructurado)
 - **Axios** (Peticiones HTTP)
@@ -14,7 +14,7 @@ Aplicación web integral para la reserva de vuelos. Permite a los usuarios regis
 - **Swiper** (Carruseles dinámicos)
 - **React Day Picker** (Selector de calendarios para las reservas)
 
-### ☕ Backend
+### Backend
 - **Java 17**
 - **Spring Boot 3.5.6**
 - **Spring Security + JWT** (Autenticación sin estado)
@@ -26,14 +26,14 @@ Aplicación web integral para la reserva de vuelos. Permite a los usuarios regis
 
 ---
 
-## 🚀 Instalación local
+## Instalación local
 
-### 🧩 Requisitos previos
+### Requisitos previos
 - Node.js 18+
 - Java 17 (JDK)
 - Maven (Opcional, el proyecto incluye un Wrapper `mvnw`)
 
-### 📦 Cloná el repositorio
+### Cloná el repositorio
 ```bash
 git clone https://github.com/tu-usuario/jetsetter.git
 cd jetsetter
@@ -41,7 +41,7 @@ cd jetsetter
 
 ---
 
-### 📁 Backend (`/reservas-backend`)
+### Backend (`/reservas-backend`)
 
 ```bash
 cd reservas-backend
@@ -73,7 +73,7 @@ En PowerShell o Windows `cmd`:
 
 ---
 
-### 🖼️ Frontend (`/reservas-frontend`)
+### Frontend (`/reservas-frontend`)
 
 Abre una nueva terminal para iniciar el frontend simultáneamente:
 
@@ -100,7 +100,7 @@ npm run dev
 
 ---
 
-## 📬 Endpoints de API Principales
+## Endpoints de API Principales
 
 | Método | Endpoint                        | Descripción                             | Auth requerida |
 |--------|---------------------------------|-----------------------------------------|----------------|
@@ -114,11 +114,11 @@ npm run dev
 | POST   | `/api/bookings/create`          | Formulario y ejecución de la reserva.   | ✅ (USER)       |
 | POST   | `/api/favorites`                | Marcar o quitar "Me gusta" de vuelo.    | ✅ (USER)       |
 
-> 📌 Por defecto, las consultas no autenticadas arrojarán código genérico de vuelos, pero los Endpoints protegidos devolverán un `401 Unauthorized`.
+> Por defecto, las consultas no autenticadas arrojarán código genérico de vuelos, pero los Endpoints protegidos devolverán un `401 Unauthorized`.
 
 ---
 
-## 🧪 Testing
+## Testing
 
 ### Backend
 Para las pruebas unitarias e integración se implementó el framework de **JUnit Jupiter** / **Mockito**, empleando el `MockMvc` integrado de Spring.
@@ -138,7 +138,7 @@ npm run lint
 
 ---
 
-## ☁️ Deploy
+## Deploy
 
 ### El proyecto está preparado para su despliegue moderno:
 - **Backend (Spring Boot):** Contiene el empaquetado y drivers de PostgreSQL embebidos. Recomendado instanciar sobre **Railway, Render o AWS**.
@@ -146,18 +146,18 @@ npm run lint
 
 ---
 
-## 👤 Autores
+## Autores
 
 - [@FrancoEnrici](https://github.com/franck12A) -> (Modificar aquí tu usuario en GitHub)
 
 ---
 
-## 📄 Licencia
+## Licencia
 Reservados todos los derechos.
 
 ---
 
-## 📞 Atención al Pasajero
+## Atención al Pasajero
 ¿Encontraste un avión fuera de ruta?
-- 🐛 Reportar error o falla
-- 📧 Contáctate: soporte@jetsetter.com
+- Reportar error o falla
+- Contáctate: soporte@jetsetter.com
